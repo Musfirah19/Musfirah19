@@ -1,16 +1,18 @@
-## Hi there 👋
+# Hi there👋, I'm Musfirah Binti Mustapa
 
-<!--
-**Musfirah19/Musfirah19** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+## About Me
+I am a recent Applied Mathematics graduate with a passion for data analysis, statistics, and continuous learning. I enjoy turning data into insights and exploring the world of AI and machine learning.
 
-Here are some ideas to get you started:
+## What I'm Currently Working On
+- Improving my skills in Data Analysis and AI/ML
+- Preparing projects and small applications using Python and Power BI
+- Teaching IGCSE Mathematics to students
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+## Tools & Technologies I Use
+- *Programming & Data*: Python, R, SQL
+- *Data Visualization*: Power BI, Excel
+- *Other Tools*: Git, GitHub
+
+## How to Reach Me
+- *Email*: [literarymusfirah@gmail.com]
+- *LinkedIn*: [https://www.linkedin.com/in/musfirah-binti-mustapa]
